@@ -1,23 +1,27 @@
 {
-  "snapshot_at": "2026-12-20T00:33:43Z",
+  "snapshot_at": "2026-12-20T20:37:49Z",
   "date": "2026-12-20",
-  "total_downloads": 4569,
-  "dmg_total": 3922,
-  "delta_total": 439,
-  "dmg_new_today": 38,
-  "total_new_today": 80,
+  "total_downloads": 4594,
+  "dmg_total": 3942,
+  "delta_total": 443,
+  "dmg_new_today": 20,
+  "total_new_today": 25,
   "dmg_per_version": [
     {
       "tag": "windows-v0.1.0",
       "dmg": 0
     },
     {
+      "tag": "v0.8.0",
+      "dmg": 0
+    },
+    {
       "tag": "v0.7.1",
-      "dmg": 2695
+      "dmg": 2713
     },
     {
       "tag": "v0.7.0",
-      "dmg": 14
+      "dmg": 15
     },
     {
       "tag": "ekko-beta1",
@@ -25,7 +29,7 @@
     },
     {
       "tag": "v0.6.1",
-      "dmg": 119
+      "dmg": 120
     },
     {
       "tag": "v0.6.0",
@@ -130,27 +134,57 @@
     {
       "assets": [
         {
+          "download_count": 0,
+          "name": "Kviskr.app.dSYM.zip"
+        },
+        {
+          "download_count": 0,
+          "name": "Kviskr.dmg"
+        },
+        {
+          "download_count": 0,
+          "name": "Kviskr40-35.delta"
+        },
+        {
+          "download_count": 0,
+          "name": "Kviskr40-37.delta"
+        },
+        {
+          "download_count": 0,
+          "name": "Kviskr40-38.delta"
+        },
+        {
+          "download_count": 0,
+          "name": "Kviskr40-39.delta"
+        }
+      ],
+      "published_at": "2026-12-20T20:37:36Z",
+      "tag": "v0.8.0"
+    },
+    {
+      "assets": [
+        {
           "download_count": 1,
           "name": "Kviskr.app.dSYM.zip"
         },
         {
-          "download_count": 2695,
+          "download_count": 2713,
           "name": "Kviskr.dmg"
         },
         {
-          "download_count": 71,
+          "download_count": 72,
           "name": "Kviskr39-33.delta"
         },
         {
-          "download_count": 71,
+          "download_count": 72,
           "name": "Kviskr39-35.delta"
         },
         {
-          "download_count": 100,
+          "download_count": 101,
           "name": "Kviskr39-37.delta"
         },
         {
-          "download_count": 72,
+          "download_count": 73,
           "name": "Kviskr39-38.delta"
         }
       ],
@@ -164,7 +198,7 @@
           "name": "Kviskr.app.dSYM.zip"
         },
         {
-          "download_count": 14,
+          "download_count": 15,
           "name": "Kviskr.dmg"
         },
         {
@@ -190,7 +224,7 @@
     {
       "assets": [
         {
-          "download_count": 129,
+          "download_count": 130,
           "name": "nb-whisper-large-kviskr-ekko-beta1-q5_0.bin"
         }
       ],
@@ -204,7 +238,7 @@
           "name": "Kviskr.app.dSYM.zip"
         },
         {
-          "download_count": 119,
+          "download_count": 120,
           "name": "Kviskr.dmg"
         },
         {
