@@ -6,6 +6,22 @@
     <description>Oppdateringer for Kviskr</description>
     <language>no</language>
     <item>
+      <title>Kviskr 0.8.0</title>
+      <pubDate>Sun, 20 Dec 2026 21:28:09 +0100</pubDate>
+      <link>https://kviskr.no</link>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.1</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v0.8.0/Kviskr.dmg" length="1107830376" type="application/octet-stream" sparkle:edSignature="BruaQIo+hnRuUBKobRiOw9mOThYSf/e/WZjI9ttplGPlTaztxsXlXfRQUmrKBLy8AbfzF4uEKCRtW2+6TYKlDA==" />
+      <sparkle:deltas>
+        <enclosure url="https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v0.8.0/Kviskr40-39.delta" sparkle:deltaFrom="39" length="18494906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yAKBdEV5bkbFJ/p9RiRg28XMxYiT64iiCPSjvuXg5/TH2jlpEcy0NCXssaqEOcYxucTtmDyfezEt2VsBRqyzBQ==" />
+        <enclosure url="https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v0.8.0/Kviskr40-38.delta" sparkle:deltaFrom="38" length="18851602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kEnRVRvqLij8dpuRxPeSK2S4ZcMVrMvDz6DdXnaCfGZvn/6w4Y18YrXGaXREmGMiNiKyUCmaf4RHa20ndtasAQ==" />
+        <enclosure url="https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v0.8.0/Kviskr40-37.delta" sparkle:deltaFrom="37" length="29560306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="f9NIo6oZP4PxGoZmTppAz8DWPUy3uQmNWzlRdxx/raQpVNfleElRl7e/q7e2lSGVq0MHEhXt5arRH2CrsZXIAg==" />
+        <enclosure url="https://github.com/andyarntsen-alt/kviskr-downloads/releases/download/v0.8.0/Kviskr40-35.delta" sparkle:deltaFrom="35" length="50056142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O42daQX9MoMiYw/WA4x2mSRBD/iuBaTXuehnnovwbJJBMxGbRxCk44ZC6YvQRgU8m1RYIop36yuLobBd7bKOAg==" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Kviskr 0.7.1</title>
       <pubDate>Sun, 11 Oct 2026 18:41:52 +0200</pubDate>
       <link>https://kviskr.no</link>
